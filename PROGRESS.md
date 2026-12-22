@@ -10,15 +10,15 @@
 | Kategori | Selesai | Total | Persentase | Status |
 | :--- | :---: | :---: | :---: | :--- |
 | **Persiapan Repo & Roadmap** | 1 | 1 | 100% | ✅ Selesai |
-| **Checklist Harian Bulan 1** | 0 | 30 | 0% | ⏳ Berjalan (Hari 1) |
+| **Checklist Harian Bulan 1** | 1 | 30 | 3% | ⏳ Berjalan (Lanjut Hari 2) |
 | **Target Mingguan Bulan 1** | 0 | 4 | 0% | ⏳ Minggu 1 |
 | **Milestone Bulan 2–12** | 0 | 11 | 0% | ⬜ Belum dimulai |
 | **Indikator Lulus (10 Skill 2032)** | 0 | 30 | 0% | ⬜ Belum dimulai |
 | **Capstone Projects** | 0 | 2 | 0% | ⬜ Belum dimulai |
 
-- **Fokus Saat Ini:** Hari 1 — *Peta konsep LLM untuk engineer* (`#1 AI Literacy` + `#2 AI, automation & data app`)
-- **Streak Belajar:** 0 hari berturut-turut
-- **Total Jam Belajar Tercatat:** 0 jam (target tahunan: ±360 jam)
+- **Fokus Saat Ini:** Hari 2 — *Setup project Node/TypeScript + server-side LLM call & streaming* (`#1 AI Literacy` + `#2 AI, automation & data app`)
+- **Streak Belajar:** 1 hari berturut-turut
+- **Total Jam Belajar Tercatat:** 1 jam (target tahunan: ±360 jam)
 - **Evaluasi Diri Kuartalan:** Baseline *Awal* sudah diisi (**18/50**, rata-rata **1.8/5**) di [Matriks Evaluasi Diri (`silabus_10_skill_2032.md`)](./silabus_10_skill_2032.md#5-matriks-evaluasi-diri-skala-15) — evaluasi berikutnya: **Bulan 3 (Mar 2027)**
 
 ---
@@ -29,7 +29,7 @@
 | :--- | :---: | :--- | :---: | :--- | :---: | :--- |
 | 2026-12-22 | Persiapan | Inisialisasi repo, silabus 10 skill 2032 & roadmap FE/Mobile 1 jam/hari | `#8` | Commit `77a0ba0` (`README.md`, `silabus_10_skill_2032.md`, `roadmap_fe_mobile_ai_1jam.md`) | — | ✅ Selesai |
 | 2026-12-22 | Persiapan | Pengisian baseline (*Awal*) Matriks Evaluasi Diri 10 skill (18/50) | `#1`–`#10` | Kolom *Awal* di `silabus_10_skill_2032.md` | — | ✅ Selesai |
-| 2026-12-22 | Hari 1 | Peta konsep LLM untuk engineer (token, context window, temperature, system/user prompt, TTFT, biaya/token) | `#1`, `#2` | *(Isi setelah selesai, mis. `month-01/day-01-llm-notes.md`)* | 60 mnt | 🎯 Hari Ini |
+| 2026-12-22 | Hari 1 | Peta konsep LLM untuk engineer (token, context window, temperature, system/user prompt, TTFT, biaya/token) + kuis active recall | `#1`, `#2` | [`month-01/day-01-llm-notes.md`](./month-01/day-01-llm-notes.md) | 60 mnt | ✅ Selesai |
 
 > *Cara update:* Setiap selesai sesi 1 jam (10 menit terakhir), tambahkan baris baru atau ubah status baris menjadi `✅ Selesai`, isi link file/catatan output, dan centang item terkait di bawah.
 
@@ -59,7 +59,7 @@
 
 ### Minggu 1 — Fondasi AI Engineering & AI Literacy (`#1` + `#2`)
 - [ ] **Target Mingguan:** 1 mini-service/script TypeScript yang memanggil LLM API dengan output JSON tervalidasi + cost/token tracking.
-- [ ] **Hari 1:** Peta konsep LLM untuk engineer: token, context window, temperature, system vs user prompt, latency (TTFT), dan biaya per token.
+- [x] **Hari 1:** Peta konsep LLM untuk engineer: token, context window, temperature, system vs user prompt, latency (TTFT), dan biaya per token.
 - [ ] **Hari 2:** Setup project Node/TypeScript (atau Bun/Deno) + panggil LLM API dari sisi *server* + *streaming response*.
 - [ ] **Hari 3:** **Structured Output** dengan schema validation (Zod/JSON Schema) untuk objek `{ kategori, sentimen, urgensi, ringkasan }`.
 - [ ] **Hari 4:** Uji *edge cases* (input ambigu, kosong, *code-switching* ID/EN, teks panjang) dan catat kegagalan.
