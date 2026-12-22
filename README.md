@@ -10,6 +10,8 @@ Silabus dan roadmap belajar 12 bulan untuk menguasai **Top 10 fastest-growing sk
    Panduan umum 4 fase (12 bulan) untuk semua 10 skill, lengkap dengan modul Level 1–3, latihan praktik, rekomendasi sumber belajar, indikator lulus, opsi *capstone project*, dan matriks evaluasi diri.
 2. **[Roadmap Personal FE & Mobile Dev — 1 Jam/Hari](./roadmap_fe_mobile_ai_1jam.md)**
    Roadmap yang sudah disesuaikan untuk **Frontend & Mobile Developer (~4–5 tahun pengalaman)** dengan komitmen **1 jam/hari** (±360 jam/tahun), memprioritaskan **AI, Automation, and Data Application** sejak Hari 1 lengkap dengan jadwal harian **30 hari pertama**.
+3. **[Achievement Checklist & Riwayat Belajar](./PROGRESS.md)**
+   Tracker progres harian (30 hari pertama), badge milestone, checklist Bulan 2–12, 30 indikator lulus dari 10 skill, riwayat belajar, dan arsip artefak mingguan.
 
 ## Ringkasan 10 Skill Target
 
