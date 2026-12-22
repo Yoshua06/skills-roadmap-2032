@@ -19,7 +19,7 @@
 - **Fokus Saat Ini:** Hari 1 — *Peta konsep LLM untuk engineer* (`#1 AI Literacy` + `#2 AI, automation & data app`)
 - **Streak Belajar:** 0 hari berturut-turut
 - **Total Jam Belajar Tercatat:** 0 jam (target tahunan: ±360 jam)
-- **Evaluasi Diri Kuartalan:** Isi baseline di [Matriks Evaluasi Diri (`silabus_10_skill_2032.md`)](./silabus_10_skill_2032.md#5-matriks-evaluasi-diri-skala-15)
+- **Evaluasi Diri Kuartalan:** Baseline *Awal* sudah diisi (**18/50**, rata-rata **1.8/5**) di [Matriks Evaluasi Diri (`silabus_10_skill_2032.md`)](./silabus_10_skill_2032.md#5-matriks-evaluasi-diri-skala-15) — evaluasi berikutnya: **Bulan 3 (Mar 2027)**
 
 ---
 
@@ -28,6 +28,7 @@
 | Tanggal | Hari | Topik / Aktivitas | Skill | Output / Artefak | Durasi | Status |
 | :--- | :---: | :--- | :---: | :--- | :---: | :--- |
 | 2026-12-22 | Persiapan | Inisialisasi repo, silabus 10 skill 2032 & roadmap FE/Mobile 1 jam/hari | `#8` | Commit `77a0ba0` (`README.md`, `silabus_10_skill_2032.md`, `roadmap_fe_mobile_ai_1jam.md`) | — | ✅ Selesai |
+| 2026-12-22 | Persiapan | Pengisian baseline (*Awal*) Matriks Evaluasi Diri 10 skill (18/50) | `#1`–`#10` | Kolom *Awal* di `silabus_10_skill_2032.md` | — | ✅ Selesai |
 | 2026-12-22 | Hari 1 | Peta konsep LLM untuk engineer (token, context window, temperature, system/user prompt, TTFT, biaya/token) | `#1`, `#2` | *(Isi setelah selesai, mis. `month-01/day-01-llm-notes.md`)* | 60 mnt | 🎯 Hari Ini |
 
 > *Cara update:* Setiap selesai sesi 1 jam (10 menit terakhir), tambahkan baris baru atau ubah status baris menjadi `✅ Selesai`, isi link file/catatan output, dan centang item terkait di bawah.
@@ -38,9 +39,9 @@
 
 ### Sudah Dicapai
 - [x] **Blueprint Ready** — Repo `skills-roadmap-2032`, silabus lengkap 10 skill, dan roadmap personal FE/Mobile 1 jam/hari telah dibuat (`77a0ba0`, 22 Des 2026).
+- [x] **Baseline Set** — Kolom *Awal* pada Matriks Evaluasi Diri untuk semua 10 skill sudah diisi (`18/50`, rata-rata `1.8/5`, 22 Des 2026).
 
 ### Belum Dicapai
-- [ ] **Baseline Set** — Mengisi kolom *Awal* pada Matriks Evaluasi Diri untuk semua 10 skill di `silabus_10_skill_2032.md`.
 - [ ] **First 7-Day Streak** — Menyelesaikan Minggu 1 (Hari 1–7) tanpa putus.
 - [ ] **Structured LLM Builder** — Punya skrip/service TypeScript yang memanggil LLM API + schema validation + tracking token/cost.
 - [ ] **AI-Native UX Maker** — Demo 60 detik UI web/mobile streaming AI dengan handling error & feedback loop.

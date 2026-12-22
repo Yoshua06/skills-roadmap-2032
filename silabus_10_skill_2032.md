@@ -377,16 +377,16 @@ Isi kolom **Awal** hari ini, lalu evaluasi ulang di akhir setiap kuartal (Bulan 
 
 | No | Skill | Awal | Bulan 3 | Bulan 6 | Bulan 9 | Bulan 12 |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
-| 1 | AI literacy | | | | | |
-| 2 | AI, automation and data application | | | | | |
-| 3 | Cybersecurity and networks | | | | | |
-| 4 | Technological literacy (excluding AI) | | | | | |
-| 5 | Agility, flexibility and resilience | | | | | |
-| 6 | Creative thinking | | | | | |
-| 7 | Analytical and systems thinking | | | | | |
-| 8 | Curiosity and lifelong learning | | | | | |
-| 9 | Leadership and social influence | | | | | |
-| 10 | Collaboration | | | | | |
+| 1 | AI literacy | 1 | | | | |
+| 2 | AI, automation and data application | 1 | | | | |
+| 3 | Cybersecurity and networks | 1 | | | | |
+| 4 | Technological literacy (excluding AI) | 3 | | | | |
+| 5 | Agility, flexibility and resilience | 2 | | | | |
+| 6 | Creative thinking | 2 | | | | |
+| 7 | Analytical and systems thinking | 1 | | | | |
+| 8 | Curiosity and lifelong learning | 3 | | | | |
+| 9 | Leadership and social influence | 2 | | | | |
+| 10 | Collaboration | 2 | | | | |
 
 ---
 
